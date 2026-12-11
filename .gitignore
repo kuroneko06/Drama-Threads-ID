@@ -1,6 +1,0 @@
-# Hasil sementara render (dibuat ulang oleh build.sh)
-out/
-voices/*.wav
-music/*.wav
-__pycache__/
-.DS_Store
