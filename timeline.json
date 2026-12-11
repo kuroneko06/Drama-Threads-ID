@@ -1,0 +1,125 @@
+{
+ "BPM": 120,
+ "BEAT": 0.5,
+ "DUR": 30,
+ "SCENES": {
+  "dawn": [
+   0,
+   7
+  ],
+  "roast": [
+   7,
+   12
+  ],
+  "dial": [
+   12,
+   13.5
+  ],
+  "mill": [
+   13.5,
+   20
+  ],
+  "brew": [
+   20,
+   24.5
+  ],
+  "city": [
+   24.5,
+   30
+  ]
+ },
+ "HIT": {
+  "axis": 0,
+  "burst": 0.4,
+  "split": 4.5,
+  "fall": 5,
+  "cutRoast": 7,
+  "crackles": [
+   9,
+   9.5,
+   10,
+   10.5,
+   10.75,
+   11,
+   11.25,
+   11.5
+  ],
+  "ticks": [
+   12,
+   12.5
+  ],
+  "dialChunk": 13,
+  "cutMill": 13.5,
+  "shatter": 14.5,
+  "lock": 18.5,
+  "cutBrew": 20,
+  "pour": 20.6,
+  "cutCity": 24.5,
+  "bulbs": [
+   26,
+   26.5,
+   27,
+   27.5
+  ],
+  "chase": 28,
+  "final": 29
+ },
+ "VO": [
+  {
+   "id": "l1",
+   "t": 1.2
+  },
+  {
+   "id": "l2",
+   "t": 4.9
+  },
+  {
+   "id": "l3",
+   "t": 7.8
+  },
+  {
+   "id": "l4",
+   "t": 14.6
+  },
+  {
+   "id": "l5",
+   "t": 20.6
+  },
+  {
+   "id": "l6",
+   "t": 25.3
+  }
+ ],
+ "SUBS": [
+  {
+   "t0": 1.1,
+   "t1": 4.3,
+   "text": "Tinggi di perbukitan, pagi dimulai."
+  },
+  {
+   "t0": 4.8,
+   "t1": 7.4,
+   "text": "Sebutir buah kopi jatuh."
+  },
+  {
+   "t0": 7.7,
+   "t1": 11.8,
+   "text": "Api mengubahnya dari hijau menjadi perunggu."
+  },
+  {
+   "t0": 14.5,
+   "t1": 18.3,
+   "text": "Baja memecahnya menjadi seribu bintang."
+  },
+  {
+   "t0": 20.5,
+   "t1": 24.2,
+   "text": "Air panas menarik keluar emasnya."
+  },
+  {
+   "t0": 25.2,
+   "t1": 28.8,
+   "text": "Dan kota pun terbangun."
+  }
+ ]
+}
